@@ -27,6 +27,8 @@ El sistema recibe las solicitudes de energía de siete sectores y decide cuáles
 
 ## Capturas de ejecución
 
+**Pantalla principal del sistema**
+
 **Programación Dinámica paso a paso**
 
 **Algoritmo Voraz paso a paso**
