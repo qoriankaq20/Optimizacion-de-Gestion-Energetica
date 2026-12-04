@@ -25,6 +25,17 @@ El sistema recibe las solicitudes de energía de siete sectores y decide cuáles
 | Complejidad en tiempo | O(n·W) | O(n log n) |
 | Complejidad en memoria | O(n·W) | O(n) |
 
+## Capturas de ejecución
+
+**Programación Dinámica paso a paso**
+
+**Algoritmo Voraz paso a paso**
+
+**Comparación de resultados**
+
+**Prueba de escalabilidad**
+
+
 ## Requisitos
 
 - Python 3.10 o superior (Tkinter viene incluido)
